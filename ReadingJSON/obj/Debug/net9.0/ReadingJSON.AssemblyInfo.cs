@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReadingJSON")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a3ec063f791ddac981fbe472905595d6d355c85e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReadingJSON")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReadingJSON")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
