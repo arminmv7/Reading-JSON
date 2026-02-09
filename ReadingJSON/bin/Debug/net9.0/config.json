@@ -1,0 +1,263 @@
+{
+  "LoadPatterns": {
+    "Dead": {
+      "DL": {
+        "Type": "Dead",
+        "SelfWeight": 1,
+        "LateralLoad": "none"
+      },
+      "SD": {
+        "Type": "SuperDead",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      }
+    },
+    "Live": {
+      "LL": {
+        "Type": "Live",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      },
+      "LRoof": {
+        "Type": "RoofLive",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      },
+      "LLPartition": {
+        "Type": "Live",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      },
+      "LLR0.5": {
+        "Type": "Live",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      },
+      "LLR": {
+        "Type": "Live",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      }
+    },
+    "Snow": {
+      "S": {
+        "Type": "Snow",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      }
+    },
+    "Mass": {
+      "Mass": {
+        "Type": "Other",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      }
+    },
+    "Quake": {
+      "EX": {
+        "Type": "Seismic",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0,
+        "C": 0.1,
+        "K": 1,
+        "Direction": "X"
+      },
+      "EY": {
+        "Type": "Seismic",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0,
+        "C": 0.1,
+        "K": 1,
+        "Direction": "Y"
+      },
+      "EXall": {
+        "Type": "Seismic",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0.05,
+        "C": 0.1,
+        "K": 1,
+        "Direction": "XAll"
+      },
+      "EYall": {
+        "Type": "Seismic",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0.05,
+        "C": 0.1,
+        "K": 1,
+        "Direction": "YAll"
+      },
+      "EZL": {
+        "Type": "Other",
+        "SelfWeight": 0,
+        "LateralLoad": "none"
+      }
+    },
+    "Drift": {
+      "EXDrift": {
+        "Type": "SeismicDrift",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0,
+        "C": 0.01,
+        "K": 1,
+        "Direction": "X"
+      },
+      "EYDrift": {
+        "Type": "SeismicDrift",
+        "SelfWeight": 0,
+        "LateralLoad": "UserCoefficient",
+        "ECC": 0,
+        "C": 0.01,
+        "K": 1,
+        "Direction": "Y"
+      }
+    }
+  },
+  "LoadCombinations": {
+    "1": {
+      "Name": "Comb1",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.4
+      }
+    },
+    "2": {
+      "Name": "Comb2",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.2,
+        "LL": 1.6,
+        "LRoof": 1.6,
+        "LLPartition": 1.6,
+        "LLR0.5": 1.6,
+        "LLR": 1.6,
+        "S": 0.5
+      }
+    },
+    "3": {
+      "Name": "Comb3",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.2,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 1.6
+      }
+    },
+    "4": {
+      "Name": "Comb4",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.2,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 0.5
+      }
+    },
+    "5": {
+      "Name": "Comb5-1",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.41,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 0.2,
+        "EXall": 1
+      }
+    },
+    "6": {
+      "Name": "Comb5-2",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.41,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 0.2,
+        "EXall": -1
+      }
+    },
+    "7": {
+      "Name": "Comb5-3",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.41,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 0.2,
+        "EYall": 1
+      }
+    },
+    "8": {
+      "Name": "Comb5-4",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 1.41,
+        "LL": 1,
+        "LRoof": 1,
+        "LLPartition": 1,
+        "LLR0.5": 1,
+        "LLR": 1,
+        "S": 0.2,
+        "EYall": -1
+      }
+    },
+    "9": {
+      "Name": "Comb6",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 0.9
+      }
+    },
+    "10": {
+      "Name": "Comb7-1",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 0.69,
+        "EXall": 1
+      }
+    },
+    "11": {
+      "Name": "Comb7-2",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 0.69,
+        "EXall": -1
+      }
+    },
+    "12": {
+      "Name": "Comb7-3",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 0.69,
+        "EYall": 1
+      }
+    },
+    "13": {
+      "Name": "Comb7-4",
+      "Type": "Strength",
+      "Factors": {
+        "DL": 0.69,
+        "EYall": -1
+      }
+    }
+  }
+} 
